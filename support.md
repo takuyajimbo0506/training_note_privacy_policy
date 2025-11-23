@@ -1,6 +1,6 @@
-# Fitly Support
+# Fitory Support
 
-For any questions or issues with Fitly, reach us at **pkpasrh@gmail.com**.
+For any questions or issues with Fitory, reach us at **pkpasrh@gmail.com**.
 
 ## How to Get Help
 - Describe the issue, device model, OS version, and the app version you are using.
